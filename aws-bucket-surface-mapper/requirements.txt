@@ -1,0 +1,8 @@
+boto3
+pandas
+scikit-learn
+streamlit
+azure-identity
+azure-monitor-query
+google-cloud-logging
+requests
